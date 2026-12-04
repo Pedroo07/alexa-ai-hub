@@ -1,0 +1,26 @@
+{
+  "port": 3456,
+  "aiProvider": "gemini",
+  "geminiModel": "gemini-3.5-flash-lite",
+  "openaiModel": "gpt-4o-mini",
+  "systemPrompt": "Você é um assistente de voz conectado a uma Alexa no Brasil. Responda sempre em português do Brasil, de forma clara, natural, direta e curta (ideal para ser falada em voz alta, no máximo 3 a 4 frases, sem formatação markdown, asteriscos ou listas longas, a menos que o usuário peça detalhes).",
+  "workMode": {
+    "apps": [
+      {
+        "name": "VS Code",
+        "processName": "Code",
+        "path": "C:\\Users\\HEITORCOCO\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "args": []
+      },
+      {
+        "name": "Google Chrome",
+        "processName": "chrome",
+        "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "args": []
+      }
+    ],
+    "urls": [
+      "https://calendar.google.com"
+    ]
+  }
+}
